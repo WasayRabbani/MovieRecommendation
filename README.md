@@ -31,7 +31,7 @@ env\Scripts\activate      # Windows
 
 3. Install dependencies:
 pip install -r requirements.txt
-Then run code once 
+Then run code once The "File.ipynb"
 
 4. Run the Streamlit app:
 streamlit run app.py
